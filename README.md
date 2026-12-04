@@ -3,6 +3,8 @@
 [![Tests](https://github.com/OHBA-analysis/osl-signflip/actions/workflows/tests.yml/badge.svg)](https://github.com/OHBA-analysis/osl-signflip/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)](https://github.com/OHBA-analysis/osl-signflip/blob/main/pyproject.toml)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/OHBA-analysis/osl-signflip/blob/main/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/osl-signflip)](https://pypi.org/project/osl-signflip/)
+[![Paper](https://img.shields.io/badge/paper-bioRxiv-b31b1b)](https://doi.org/10.64898/2026.12.02.769701)
 
 **Fast, reproducible sign-flipping for source-reconstructed M/EEG data.**
 
@@ -122,5 +124,9 @@ requirements and instructions.
 
 ## 📝 Citation
 
-If you use `osl-signflip`, please cite the accompanying paper (citation to be added). Citation metadata is also
-available in [`CITATION.cff`](https://github.com/OHBA-analysis/osl-signflip/blob/main/CITATION.cff).
+If you use `osl-signflip`, please cite the accompanying paper:
+
+> Cho, S., Parker Jones, O., Woolrich, M., & Gohil, C. (2026). Fast and reproducible sign-flipping methods for
+> source-level M/EEG parcel time courses. *bioRxiv*. https://doi.org/10.64898/2026.12.02.769701
+
+Citation metadata is also available in [`CITATION.cff`](https://github.com/OHBA-analysis/osl-signflip/blob/main/CITATION.cff).

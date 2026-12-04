@@ -46,6 +46,7 @@ all = ["osl_signflip[mne,dev]"]
 [project.urls]
 Homepage = "https://github.com/OHBA-analysis/osl-signflip"
 Issues = "https://github.com/OHBA-analysis/osl-signflip/issues"
+Paper = "https://doi.org/10.64898/2026.12.02.769701"
 
 # The version number is derived automatically from git tags (e.g. v0.1.0 -> 0.1.0)
 [tool.hatch.version]

@@ -15,3 +15,19 @@ keywords:
   - source reconstruction
   - dipole sign ambiguity
   - Z2 synchronization
+preferred-citation:
+  type: article
+  title: "Fast and reproducible sign-flipping methods for source-level M/EEG parcel time courses"
+  authors:
+    - family-names: Cho
+      given-names: SungJun
+    - family-names: Parker Jones
+      given-names: Oiwi
+    - family-names: Woolrich
+      given-names: Mark
+    - family-names: Gohil
+      given-names: Chetan
+  journal: bioRxiv
+  year: 2026
+  doi: "10.64898/2026.12.02.769701"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.02.769701"
